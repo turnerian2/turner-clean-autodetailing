@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turner Clean Auto Detailing - Reviews</title>
+    <link rel="stylesheet" href="turnercleanautodetailing.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="wrapper">
+    <header>
+        <h1><a href="index.html">Customer Reviews</a></h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li> 
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="addons.html">Add Ons</a></li>
+            <li><a href="whydetailing.html">Why Us?</a></li>
+            <li id="smaller"><a href="aboutcontact.html">About/Contact</a></li>
+        </ul>
+    </nav>
+
+    <div id="whyushero"></div>
+
+    <main>
+        <h2>See what our clients say about us</h2>
+
+        <div class="tabs">
+            <ul>
+                <li class="trigger active" data-targets="#testimonials">Testimonials</li>
+                <li class="trigger" data-targets="#stars">Star Ratings</li>
+                <li class="trigger" data-targets="#whychoose">Why Choose Us?</li>
+                <li class="trigger" data-targets="#stories">Customer Stories</li>
+            </ul>
+
+            <!-- Tab Content -->
+            <div id="testimonials" class="content active">
+                <h3>Customer Testimonials</h3>
+                <p>“Turner Clean Auto Detailing made my car look brand new! I can’t believe the attention to detail.” – Sarah L.</p>
+                <p>“Professional and reliable service every time. Highly recommend!” – Jason M.</p>
+            </div>
+
+            <div id="stars" class="content">
+                <h3>Star Ratings</h3>
+                <p>⭐⭐⭐⭐⭐ 4.9/5 average from 50+ reviews on Google</p>
+                <p>⭐⭐⭐⭐⭐ “Best detailing service in town!” – Local Business Owner</p>
+            </div>
+
+            <div id="whychoose" class="content">
+                <h3>Why Choose Us?</h3>
+                <ul>
+                    <li>Meticulous, professional detailing</li>
+                    <li>Save time vs DIY cleaning</li>
+                    <li>Trusted by local customers</li>
+                    <li>We treat every car as if it were our own</li>
+                </ul>
+            </div>
+
+            <div id="stories" class="content">
+                <h3>Customer Stories</h3>
+                <p>“I was amazed when I picked up my car; it looked showroom-ready! My friends were jealous.” – Emily R.</p>
+                <p>“I tried DIY cleaning, but nothing compares to Turner's service. Worth every penny.” – Mark T.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        Copyright &copy; 2026 Turner Clean Auto Detailing<br>
+        <a href="mailto:turnercleanautodetailing@gmail.com">turnercleanautodetailing@gmail.com</a>
+    </footer>
+</div>
+
+<!-- Tabs JS -->
+<script type="module">
+    import Tabs from './tabs.js';
+    const tabs = new Tabs(document.querySelector('.tabs'));
+    tabs.init();
+</script>
+</body>
+</html>
